@@ -98,9 +98,8 @@ footer{border-top:1px solid var(--line);padding:28px 0;text-align:center;color:v
 // ===== Edit senarai video di sini =====
 const TIKTOK="https://www.tiktok.com/@fzitronics";
 const videos=[
-  {part:"Part 1",title:"Apa itu Resistor?",dur:"0:40",desc:"Pengenalan resistor: fungsi, simbol dan kenapa ia penting dalam litar.",url:TIKTOK,icon:"⚡"},
-  {part:"Part 2",title:"Cara Baca Kod Warna Resistor",dur:"",desc:"Baca nilai resistor daripada gelang warna dengan mudah.",url:TIKTOK,icon:"🎨"},
-  {part:"Akan datang",title:"Video Seterusnya",dur:"",desc:"Lebih banyak topik elektronik BM. Ikuti TikTok untuk kemas kini.",url:"#",icon:"🔧",soon:true}
+  {part:"Part 1",title:"Apa itu Resistor?",dur:"0:40",desc:"Pernah bakar LED sebab lupa letak resistor? Ini sebab resistor wajib ada dalam litar.",url:"https://vt.tiktok.com/ZSsAaBEwC/",icon:"⚡"},
+  {part:"Part 2",title:"Cara Baca Kod Warna Resistor",dur:"",desc:"Belajar baca nilai resistor daripada jalur warna. Ikuti TikTok untuk video ini.",url:"#",icon:"🎨",soon:true}
 ];
 document.getElementById('vids').innerHTML=videos.map(v=>`
 <article class="vid ${v.soon?'soon':''}">
