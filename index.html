@@ -128,5 +128,10 @@ function calc(){
 tbl.innerHTML=C.map(c=>`<div style="background:${c[1]};color:${['#000000','#7b3f00','#e11d1d','#16a34a','#2563eb','#8b5cf6'].includes(c[1])?'#fff':'#000'}">${c[2]}<br>${c[0]}</div>`).join('');
 calc();
 </script>
+<script data-goatcounter="https://fzitronics.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>
+// Jejak klik pada pautan video
+document.addEventListener("click",e=>{const a=e.target.closest(".vid a");if(!a||!window.goatcounter||!goatcounter.count)return;const t=a.closest(".vid").querySelector("h3").textContent;goatcounter.count({path:"klik-video/"+t,title:t,event:true})});
+</script>
 </body>
 </html>
