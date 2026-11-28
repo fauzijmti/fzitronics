@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FZITRONICS - Video Tutorial Elektronik BM</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b1220;--card:#121c30;--line:#22304d;--txt:#e8eefc;--mut:#8fa2c7;--acc:#2ee6a6;--acc2:#ffb703}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--txt);font-family:Inter,system-ui,sans-serif;line-height:1.6}
+h1,h2,h3{font-family:'Space Grotesk',sans-serif}
+a{color:inherit}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
+.logo{font-family:'Space Grotesk';font-weight:700;font-size:20px;letter-spacing:.5px}
+.logo span{color:var(--acc)}
+nav a.btn-s{font-size:14px;text-decoration:none;color:var(--mut)}
+.hero{padding:48px 0 40px;text-align:center}
+.hero h1{font-size:clamp(34px,7vw,60px);line-height:1.1}
+.hero h1 em{font-style:normal;color:var(--acc)}
+.hero p{color:var(--mut);max-width:520px;margin:16px auto 26px}
+.btn{display:inline-block;background:var(--acc);color:#04130d;font-weight:700;padding:12px 24px;border-radius:999px;text-decoration:none;font-family:'Space Grotesk'}
+.btn:hover{filter:brightness(1.1)}
+.trace{height:2px;background:repeating-linear-gradient(90deg,var(--acc) 0 14px,transparent 14px 22px);opacity:.35;margin:8px 0 0}
+section{padding:44px 0}
+section>h2{font-size:28px;margin-bottom:6px}
+.sub{color:var(--mut);margin-bottom:24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.vid{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.thumb{aspect-ratio:9/12;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;background:linear-gradient(160deg,#16294a,#0d1a30);position:relative;padding:16px;text-align:center}
+.thumb .part{position:absolute;top:12px;left:12px;background:var(--acc2);color:#1a1200;font-weight:700;font-size:12px;padding:3px 10px;border-radius:999px}
+.thumb .dur{position:absolute;bottom:12px;right:12px;background:#000a;font-size:12px;padding:2px 8px;border-radius:6px}
+.thumb h3{font-size:22px}
+.vbody{padding:16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.vbody p{color:var(--mut);font-size:14px;flex:1}
+.vbody a{color:var(--acc);font-weight:500;text-decoration:none;font-size:14px}
+.soon{opacity:.6}
+.soon .vbody a{color:var(--mut);pointer-events:none}
+.tool{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px}
+.res-wrap{display:flex;justify-content:center;margin:6px 0 18px}
+.sel{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:12px;margin-bottom:18px}
+.sel label{font-size:12px;color:var(--mut);display:block;margin-bottom:4px}
+select{width:100%;background:#0b1527;color:var(--txt);border:1px solid var(--line);border-radius:10px;padding:9px;font-size:14px}
+.out{text-align:center;font-family:'Space Grotesk';font-size:clamp(28px,6vw,44px);color:var(--acc)}
+.out small{display:block;font-size:14px;color:var(--mut);font-family:Inter}
+.tbl{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:20px}
+.tbl div{border-radius:10px;padding:8px 4px;text-align:center;font-size:13px;font-weight:600;border:1px solid #0004}
+footer{border-top:1px solid var(--line);padding:28px 0;text-align:center;color:var(--mut);font-size:14px}
+@media(max-width:520px){.tbl{grid-template-columns:repeat(5,1fr);font-size:11px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav><div class="logo">FZI<span>TRONICS</span></div><a class="btn-s" href="#video">Video</a></nav>
+  <header class="hero">
+    <h1>Belajar <em>Elektronik</em><br>dalam Bahasa Malaysia</h1>
+    <p>Video pendek, mudah faham. Daripada komponen asas sampai projek sebenar, oleh seorang pensyarah elektronik.</p>
+    <a class="btn" href="https://www.tiktok.com/@fzitronics" target="_blank" rel="noopener">Ikuti @fzitronics di TikTok</a>
+  </header>
+  <div class="trace"></div>
+
+  <section id="video">
+    <h2>Senarai Video</h2>
+    <p class="sub">Ikut turutan supaya senang faham.</p>
+    <div class="grid" id="vids"></div>
+  </section>
+
+  <section id="kalkulator">
+    <h2>Kalkulator Kod Warna Resistor</h2>
+    <p class="sub">Latihan selepas tonton Part 2. Pilih warna gelang, nilai terus dikira.</p>
+    <div class="tool">
+      <div class="res-wrap">
+        <svg viewBox="0 0 300 80" width="100%" style="max-width:360px" aria-label="Resistor">
+          <line x1="0" y1="40" x2="60" y2="40" stroke="#9aa7bd" stroke-width="5"/>
+          <line x1="240" y1="40" x2="300" y2="40" stroke="#9aa7bd" stroke-width="5"/>
+          <rect x="55" y="12" width="190" height="56" rx="26" fill="#d9c08f"/>
+          <rect id="b1" x="90" y="12" width="14" height="56" fill="#000"/>
+          <rect id="b2" x="120" y="12" width="14" height="56" fill="#000"/>
+          <rect id="b3" x="150" y="12" width="14" height="56" fill="#000"/>
+          <rect id="b4" x="205" y="12" width="14" height="56" fill="#d4a017"/>
+        </svg>
+      </div>
+      <div class="sel">
+        <div><label>Gelang 1</label><select id="s1"></select></div>
+        <div><label>Gelang 2</label><select id="s2"></select></div>
+        <div><label>Pendarab</label><select id="s3"></select></div>
+        <div><label>Toleransi</label><select id="s4"></select></div>
+      </div>
+      <div class="out" id="out"></div>
+      <div class="tbl" id="tbl"></div>
+    </div>
+  </section>
+</div>
+<footer>© FZITRONICS · Elektronik BM untuk semua</footer>
+
+<script>
+// ===== Edit senarai video di sini =====
+const TIKTOK="https://www.tiktok.com/@fzitronics";
+const videos=[
+  {part:"Part 1",title:"Apa itu Resistor?",dur:"0:40",desc:"Pengenalan resistor: fungsi, simbol dan kenapa ia penting dalam litar.",url:TIKTOK,icon:"⚡"},
+  {part:"Part 2",title:"Cara Baca Kod Warna Resistor",dur:"",desc:"Baca nilai resistor daripada gelang warna dengan mudah.",url:TIKTOK,icon:"🎨"},
+  {part:"Akan datang",title:"Video Seterusnya",dur:"",desc:"Lebih banyak topik elektronik BM. Ikuti TikTok untuk kemas kini.",url:"#",icon:"🔧",soon:true}
+];
+document.getElementById('vids').innerHTML=videos.map(v=>`
+<article class="vid ${v.soon?'soon':''}">
+  <div class="thumb"><span class="part">${v.part}</span><div style="font-size:54px">${v.icon}</div><h3>${v.title}</h3>${v.dur?`<span class="dur">${v.dur}</span>`:''}</div>
+  <div class="vbody"><p>${v.desc}</p><a href="${v.url}" target="_blank" rel="noopener">${v.soon?'Tidak lama lagi':'Tonton di TikTok →'}</a></div>
+</article>`).join('');
+
+// ===== Kalkulator =====
+const C=[
+ ["Hitam","#000000",0,1,null],["Coklat","#7b3f00",1,10,1],["Merah","#e11d1d",2,100,2],
+ ["Oren","#ff7a00",3,1e3,null],["Kuning","#ffd60a",4,1e4,null],["Hijau","#16a34a",5,1e5,.5],
+ ["Biru","#2563eb",6,1e6,.25],["Ungu","#8b5cf6",7,1e7,.1],["Kelabu","#8a8f98",8,null,null],["Putih","#ffffff",9,null,null]];
+const GOLD=["Emas","#d4a017"],SILV=["Perak","#c0c7d1"];
+const digits=C, mult=[...C.filter(c=>c[3]),["Emas","#d4a017",null,.1],["Perak","#c0c7d1",null,.01]];
+const tol=[["Coklat","#7b3f00",1],["Merah","#e11d1d",2],["Emas","#d4a017",5],["Perak","#c0c7d1",10]];
+const fill=(id,arr,def)=>{const s=document.getElementById(id);s.innerHTML=arr.map((c,i)=>`<option value="${i}">${c[0]}</option>`).join('');s.value=def;s.onchange=calc};
+fill('s1',digits,1);fill('s2',digits,0);fill('s3',mult,2);fill('s4',tol,2);
+function fmt(o){if(o>=1e6)return +(o/1e6).toFixed(2)+" MΩ";if(o>=1e3)return +(o/1e3).toFixed(2)+" kΩ";return +o.toFixed(2)+" Ω"}
+function calc(){
+  const a=digits[+s1.value],b=digits[+s2.value],m=mult[+s3.value],t=tol[+s4.value];
+  b1.setAttribute('fill',a[1]);b2.setAttribute('fill',b[1]);b3.setAttribute('fill',m[1]);b4.setAttribute('fill',t[1]);
+  const v=(a[2]*10+b[2])*m[3];
+  out.innerHTML=`${fmt(v)} ± ${t[2]}%<small>(${a[2]}${b[2]} × ${m[3]})</small>`;
+}
+tbl.innerHTML=C.map(c=>`<div style="background:${c[1]};color:${['#000000','#7b3f00','#e11d1d','#16a34a','#2563eb','#8b5cf6'].includes(c[1])?'#fff':'#000'}">${c[2]}<br>${c[0]}</div>`).join('');
+calc();
+</script>
+</body>
+</html>
